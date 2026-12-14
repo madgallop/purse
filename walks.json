@@ -1,9 +1,25 @@
 {
- "generated": "2026-12-08T21:53:34Z",
+ "generated": "2026-12-14T20:47:55Z",
  "walkers": {
   "amy": {
    "name": "Amy",
    "group": "core"
+  },
+  "alexa": {
+   "name": "Alexa",
+   "group": "friend"
+  },
+  "eliza": {
+   "name": "Eliza",
+   "group": "friend"
+  },
+  "kathy": {
+   "name": "Kathy",
+   "group": "friend"
+  },
+  "nikko": {
+   "name": "Nikko",
+   "group": "friend"
   },
   "zane": {
    "name": "Zane",
@@ -15,6 +31,258 @@
   }
  },
  "walks": [
+  {
+   "who": "alexa",
+   "name": "Lunch Walk",
+   "gpx": "data/friends/alexa/Alexa_12_13_afternoon.gpx",
+   "csv": "data/friends/alexa/alexa_12_13_afternoon.csv",
+   "start": "2026-12-13T17:51:37Z",
+   "duration_s": 1275,
+   "distance_m": 2121,
+   "bbox": [
+    40.802856,
+    -73.96744,
+    40.808013,
+    -73.960418
+   ],
+   "readings": 1266,
+   "stressed_pct": 28.1,
+   "avg_rise": 3.4,
+   "pet": 1,
+   "gsr_cal": 653.0,
+   "id": "alexa/2026-12-13-lunch-walk"
+  },
+  {
+   "who": "amy",
+   "name": "Lunch Walk",
+   "gpx": "data/amy/amy_12_13_afternoon.gpx",
+   "csv": "data/amy/amy_12_13_lunch_walk_corrected.csv",
+   "start": "2026-12-13T17:33:25Z",
+   "duration_s": 453,
+   "distance_m": 878,
+   "bbox": [
+    40.801873,
+    -73.967533,
+    40.802943,
+    -73.961772
+   ],
+   "readings": 442,
+   "stressed_pct": 10.6,
+   "avg_rise": -6.9,
+   "pet": 0,
+   "gsr_cal": 653.0,
+   "id": "amy/2026-12-13-lunch-walk"
+  },
+  {
+   "who": "amy",
+   "name": "Afternoon Walk",
+   "gpx": "data/amy/amy_12_11_afternoon.gpx",
+   "csv": "data/amy/amy_12_11_afternoon.csv",
+   "start": "2026-12-11T18:16:50Z",
+   "duration_s": 718,
+   "distance_m": 1184,
+   "bbox": [
+    40.801709,
+    -73.964027,
+    40.807667,
+    -73.961285
+   ],
+   "readings": 711,
+   "stressed_pct": 8.7,
+   "avg_rise": 1.7,
+   "pet": 0,
+   "gsr_cal": 653.0,
+   "id": "amy/2026-12-11-afternoon-walk"
+  },
+  {
+   "who": "amy",
+   "name": "Morning Walk",
+   "gpx": "data/amy/amy_12_11_morning.gpx",
+   "csv": "data/amy/amy_12_11_morning.csv",
+   "start": "2026-12-11T13:53:47Z",
+   "duration_s": 831,
+   "distance_m": 1434,
+   "bbox": [
+    40.801885,
+    -73.963854,
+    40.808475,
+    -73.959703
+   ],
+   "readings": 826,
+   "stressed_pct": 14.8,
+   "avg_rise": -0.6,
+   "pet": 0,
+   "gsr_cal": 653.0,
+   "id": "amy/2026-12-11-morning-walk"
+  },
+  {
+   "who": "madeleine",
+   "name": "Night Walk",
+   "gpx": "data/madeleine/madeleine_12_10_new.gpx",
+   "csv": "data/madeleine/madeleine_12_10_evening.csv",
+   "start": "2026-12-11T02:47:21Z",
+   "duration_s": 610,
+   "distance_m": 923,
+   "bbox": [
+    40.801816,
+    -73.963865,
+    40.807402,
+    -73.961269
+   ],
+   "readings": 523,
+   "stressed_pct": 11.9,
+   "avg_rise": 1.9,
+   "pet": 2,
+   "gsr_cal": 653.0,
+   "id": "madeleine/2026-12-10-night-walk"
+  },
+  {
+   "who": "kathy",
+   "name": "Afternoon Walk",
+   "gpx": "data/friends/kathy/kathy_12_10_afternoon.gpx",
+   "csv": "data/friends/kathy/kathy_12_10_afternoon.csv",
+   "start": "2026-12-10T18:09:20Z",
+   "duration_s": 2398,
+   "distance_m": 3020,
+   "bbox": [
+    40.805647,
+    -73.96253,
+    40.808672,
+    -73.957313
+   ],
+   "readings": 1049,
+   "stressed_pct": 41.7,
+   "avg_rise": 8.2,
+   "pet": 0,
+   "gsr_cal": 653.0,
+   "id": "kathy/2026-12-10-afternoon-walk"
+  },
+  {
+   "who": "nikko",
+   "name": "Lunch Walk",
+   "gpx": "data/friends/nikko/nikko_12_10_afternoon.gpx",
+   "csv": "data/friends/nikko/nikko_12_10_afternoon.csv",
+   "start": "2026-12-10T16:53:58Z",
+   "duration_s": 4186,
+   "distance_m": 660,
+   "bbox": [
+    40.807836,
+    -73.961201,
+    40.808402,
+    -73.960061
+   ],
+   "readings": 4068,
+   "stressed_pct": 23.8,
+   "avg_rise": 1.5,
+   "pet": 0,
+   "gsr_cal": 653.0,
+   "id": "nikko/2026-12-10-lunch-walk"
+  },
+  {
+   "who": "madeleine",
+   "name": "Morning Walk",
+   "gpx": "data/madeleine/madeleine_12_10_am.gpx",
+   "csv": "data/madeleine/madeleine_12_12_am.csv",
+   "start": "2026-12-10T14:23:15Z",
+   "duration_s": 2157,
+   "distance_m": 2811,
+   "bbox": [
+    40.805351,
+    -73.959899,
+    40.810334,
+    -73.945667
+   ],
+   "readings": 1944,
+   "stressed_pct": 17.1,
+   "avg_rise": 2.4,
+   "pet": 0,
+   "gsr_cal": 653.0,
+   "id": "madeleine/2026-12-10-morning-walk"
+  },
+  {
+   "who": "madeleine",
+   "name": "Evening stroll",
+   "gpx": "data/madeleine/Evening_stroll.gpx",
+   "csv": "data/madeleine/walk_12_09_evening.csv",
+   "start": "2026-12-09T22:24:42Z",
+   "duration_s": 3132,
+   "distance_m": 3830,
+   "bbox": [
+    40.801392,
+    -73.966504,
+    40.808404,
+    -73.950114
+   ],
+   "readings": 3131,
+   "stressed_pct": 8.6,
+   "avg_rise": 0.1,
+   "pet": 2,
+   "gsr_cal": 653.0,
+   "id": "madeleine/2026-12-09-evening-stroll"
+  },
+  {
+   "who": "eliza",
+   "name": "Afternoon Walk",
+   "gpx": "data/friends/eliza/eliza_12_09_afternoon.gpx",
+   "csv": "data/friends/eliza/eliza_12_09_afternoon.csv",
+   "start": "2026-12-09T20:15:18Z",
+   "duration_s": 869,
+   "distance_m": 1271,
+   "bbox": [
+    40.80731,
+    -73.963009,
+    40.808616,
+    -73.959732
+   ],
+   "readings": 864,
+   "stressed_pct": 11.9,
+   "avg_rise": -0.7,
+   "pet": 0,
+   "gsr_cal": 653.0,
+   "id": "eliza/2026-12-09-afternoon-walk"
+  },
+  {
+   "who": "madeleine",
+   "name": "Afternoon Walk",
+   "gpx": "data/madeleine/Afternoon_Walk.gpx",
+   "csv": "data/madeleine/madeleine_12_09_afternoon.csv",
+   "start": "2026-12-09T19:43:06Z",
+   "duration_s": 843,
+   "distance_m": 1362,
+   "bbox": [
+    40.805958,
+    -73.960628,
+    40.809203,
+    -73.949825
+   ],
+   "readings": 820,
+   "stressed_pct": 13.5,
+   "avg_rise": 0.7,
+   "pet": 2,
+   "gsr_cal": 653.0,
+   "id": "madeleine/2026-12-09-afternoon-walk"
+  },
+  {
+   "who": "madeleine",
+   "name": "Way to Jess house",
+   "gpx": "data/madeleine/Way_to_Jess_house.gpx",
+   "csv": "data/madeleine/madeleine_12_08_evening.csv",
+   "start": "2026-12-08T22:21:10Z",
+   "duration_s": 344,
+   "distance_m": 724,
+   "bbox": [
+    40.808136,
+    -73.960587,
+    40.809347,
+    -73.958439
+   ],
+   "readings": 326,
+   "stressed_pct": 34.7,
+   "avg_rise": 5.3,
+   "pet": 2,
+   "gsr_cal": 653.0,
+   "id": "madeleine/2026-12-08-way-to-jess-house"
+  },
   {
    "who": "zane",
    "name": "Zane walk",
