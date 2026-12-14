@@ -1,1 +1,12 @@
-{"walks": {}}
+{
+  "walks": {
+    "amy/2026-12-04-afternoon-walk": {
+      "moments": [
+        {
+          "s": 821,
+          "text": "checkout at cvs!"
+        }
+      ]
+    }
+  }
+}
